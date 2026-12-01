@@ -1,0 +1,162 @@
+/* W3Schools Box Sizing & Body Style */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #f1f1f1;
+  color: #333333;
+  line-height: 1.6;
+}
+
+img, video {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Header */
+header {
+  background-color: #04AA6D;
+  color: white;
+  text-align: center;
+  padding: 25px 15px;
+}
+
+/* Navigation Bar using Flexbox */
+nav {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  background-color: #333333;
+  padding: 12px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 8px 14px;
+}
+
+nav a:hover {
+  background-color: #04AA6D;
+}
+
+/* Main Page Layout using CSS Grid */
+.grid-container {
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+  gap: 20px;
+  max-width: 1100px;
+  margin: 20px auto;
+  padding: 0 15px;
+}
+
+section, aside {
+  background-color: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border: 1px solid #dddddd;
+}
+
+/* Course Cards using CSS Grid */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.card {
+  background-color: #f9f9f9;
+  border: 1px solid #cccccc;
+  padding: 15px;
+}
+
+.card:hover {
+  border-color: #04AA6D;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 8px 12px;
+  background-color: #04AA6D;
+  color: white;
+  text-decoration: none;
+}
+
+.btn:hover {
+  background-color: #038a58;
+}
+
+/* Figure and Caption */
+figure {
+  margin: 15px 0;
+  padding: 10px;
+  border: 1px solid #cccccc;
+  background-color: #f9f9f9;
+}
+
+figcaption {
+  margin-top: 8px;
+  font-size: 14px;
+  color: #555555;
+}
+
+/* Multimedia Section using Flexbox */
+.media-flex {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: stretch;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.media-item {
+  flex: 1 1 280px;
+  background-color: #f9f9f9;
+  border: 1px solid #cccccc;
+  padding: 15px;
+}
+
+audio {
+  width: 100%;
+}
+
+/* Footer */
+footer {
+  background-color: #333333;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+/* Responsive Media Queries (W3Schools Breakpoints) */
+/* Tablet View */
+@media screen and (max-width: 900px) {
+  .grid-container {
+    grid-template-columns: 1fr;
+  }
+
+  .card-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile View */
+@media screen and (max-width: 600px) {
+  nav {
+    flex-direction: column;
+  }
+
+  .card-grid {
+    grid-template-columns: 1fr;
+  }
+}
